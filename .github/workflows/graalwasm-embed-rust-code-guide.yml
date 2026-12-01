@@ -23,7 +23,7 @@ jobs:
         run: curl https://rustwasm.github.io/wasm-pack/installer/init.sh -sSf | sh
 
       - name: Set up GraalVM
-        uses: graalvm/setup-graalvm@v1.6.9
+        uses: graalvm/setup-graalvm@v1.6.10
         with:
           version: '25.4'
           distribution: 'graalvm'

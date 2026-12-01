@@ -27,7 +27,7 @@ jobs:
           cd emsdk
           ./emsdk install latest
           ./emsdk activate latest
-      - uses: graalvm/setup-graalvm@v1.6.9
+      - uses: graalvm/setup-graalvm@v1.6.10
         with:
           version: '25.4'
           distribution: 'graalvm'

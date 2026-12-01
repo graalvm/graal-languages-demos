@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v7.0.1
       - name: Download Espresso
         run: curl -sL -o $RUNNER_TEMP/espresso-linux-amd64.tar.gz https://gds.oracle.com/download/espresso/archive/espresso25-25.4.4.1.1-linux-amd64.tar.gz
-      - uses: actions/setup-java@v6.2.0
+      - uses: actions/setup-java@v6.3.0
         with:
           java-version: '25'
           distribution: 'jdkfile'
