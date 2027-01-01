@@ -15,6 +15,6 @@
     "@babel/preset-env": "^8.0.6",
     "babel-loader": "^10.0.0",
     "webpack": "^5.99.7",
-    "webpack-cli": "^7.2.3"
+    "webpack-cli": "^8.0.0"
   }
 }
